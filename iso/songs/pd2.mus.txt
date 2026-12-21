@@ -1,0 +1,4 @@
+1 xa curse/Voices.xa 1 0
+1 xa curse/Inst.xa 1 1
+1 xa 8f/Voices.xa 1 2
+1 xa 8f/Inst.xa 1 3
