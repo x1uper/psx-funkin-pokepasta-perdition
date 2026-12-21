@@ -297,7 +297,7 @@
 		"up.tim",
 		"right.tim"
 	],
-	"archive_path": "\\\\CHAR\\\\CARMINE.ARC;1",
+	"archive_path": "\\CHAR\\CARMINE.ARC;1",
 	"health_index": 5,
 	"healthbar_color": "0xFFFFFF",
 	"camera_position": {

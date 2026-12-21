@@ -297,7 +297,7 @@
 		"up.tim",
 		"right.tim"
 	],
-	"archive_path": "\\\\CHAR\\\\ST3V3N.ARC;1",
+	"archive_path": "\\CHAR\\ST3V3N.ARC;1",
 	"health_index": 4,
 	"healthbar_color": "0xFFFFFF",
 	"camera_position": {

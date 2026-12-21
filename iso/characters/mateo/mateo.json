@@ -297,7 +297,7 @@
 		"up.tim",
 		"right.tim"
 	],
-	"archive_path": "\\\\CHAR\\\\MATEO.ARC;1",
+	"archive_path": "\\CHAR\\MATEO.ARC;1",
 	"health_index": 10,
 	"healthbar_color": "0xFFFFFF",
 	"camera_position": {
