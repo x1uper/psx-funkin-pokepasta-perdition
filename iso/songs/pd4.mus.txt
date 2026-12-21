@@ -1,0 +1,4 @@
+1 xa homicide/Voices.xa 1 0
+1 xa homicide/Inst.xa 1 1
+1 xa strangled-mario-mix/Voices.xa 1 2
+1 xa strangled-mario-mix/Inst.xa 1 3
