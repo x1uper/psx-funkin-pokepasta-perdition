@@ -62,6 +62,52 @@
 				<file name = "1.4n.cht" type = "data" source = "iso/songs/tutorial/tutorial.cht"/>
 				<file name = "1.4h.cht" type = "data" source = "iso/songs/tutorial/tutorial-hard.cht"/>
 			</dir>
+			<!-- Perdition week 2 assets -->
+			<dir name = "week2">
+				<file name = "back1.arc" type = "data" source = "iso/stages/graveyard/back.arc"/>
+				<file name = "2.1e.cht" type = "data" source = "iso/songs/prologue/prologue-easy.cht"/>
+				<file name = "2.1n.cht" type = "data" source = "iso/songs/prologue/prologue.cht"/>
+				<file name = "2.1h.cht" type = "data" source = "iso/songs/prologue/prologue-hard.cht"/>
+
+				<file name = "back2.arc" type = "data" source = "iso/stages/pallettown/back.arc"/>
+				<file name = "2.2e.cht" type = "data" source = "iso/songs/strangled/strangled-easy.cht"/>
+				<file name = "2.2n.cht" type = "data" source = "iso/songs/strangled/strangled.cht"/>
+				<file name = "2.2h.cht" type = "data" source = "iso/songs/strangled/strangled-hard.cht"/>
+
+				<file name = "back3.arc" type = "data" source = "iso/stages/lab/back.arc"/>
+				<file name = "2.3e.cht" type = "data" source = "iso/songs/curse/curse-easy.cht"/>
+				<file name = "2.3n.cht" type = "data" source = "iso/songs/curse/curse.cht"/>
+				<file name = "2.3h.cht" type = "data" source = "iso/songs/curse/curse-hard.cht"/>
+			</dir>
+			<!-- Perdition week 3 assets -->
+			<dir name = "week3">
+				<file name = "back1.arc" type = "data" source = "iso/stages/battleground/back.arc"/>
+				<file name = "3.1e.cht" type = "data" source = "iso/songs/8f/8f-easy.cht"/>
+				<file name = "3.1n.cht" type = "data" source = "iso/songs/8f/8f.cht"/>
+				<file name = "3.1h.cht" type = "data" source = "iso/songs/8f/8f-hard.cht"/>
+
+				<file name = "back2.arc" type = "data" source = "iso/stages/glitched/back.arc"/>
+				<file name = "3.2e.cht" type = "data" source = "iso/songs/malfunction/malfunction-easy.cht"/>
+				<file name = "3.2n.cht" type = "data" source = "iso/songs/malfunction/malfunction.cht"/>
+				<file name = "3.2h.cht" type = "data" source = "iso/songs/malfunction/malfunction-hard.cht"/>
+
+				<file name = "back3.arc" type = "data" source = "iso/stages/redroom/back.arc"/>
+				<file name = "3.3e.cht" type = "data" source = "iso/songs/tarnished/tarnished-easy.cht"/>
+				<file name = "3.3n.cht" type = "data" source = "iso/songs/tarnished/tarnished.cht"/>
+				<file name = "3.3h.cht" type = "data" source = "iso/songs/tarnished/tarnished-hard.cht"/>
+			</dir>
+			<!-- Perdition week 4 assets -->
+			<dir name = "week4">
+				<file name = "back1.arc" type = "data" source = "iso/stages/snowfield/back.arc"/>
+				<file name = "4.1e.cht" type = "data" source = "iso/songs/homicide/homicide-easy.cht"/>
+				<file name = "4.1n.cht" type = "data" source = "iso/songs/homicide/homicide.cht"/>
+				<file name = "4.1h.cht" type = "data" source = "iso/songs/homicide/homicide-hard.cht"/>
+
+				<file name = "back2.arc" type = "data" source = "iso/stages/mushroom/back.arc"/>
+				<file name = "4.2e.cht" type = "data" source = "iso/songs/strangled-mario-mix/strangled-mario-mix-easy.cht"/>
+				<file name = "4.2n.cht" type = "data" source = "iso/songs/strangled-mario-mix/strangled-mario-mix.cht"/>
+				<file name = "4.2h.cht" type = "data" source = "iso/songs/strangled-mario-mix/strangled-mario-mix-hard.cht"/>
+			</dir>
 			<!-- Character assets -->
 			<dir name = "char">
 				<!-- Boyfriend assets -->
@@ -72,6 +118,24 @@
 				<!-- Dad assets -->
 				<file name = "dad.chr" type = "data" source = "iso/characters/dad/dad.chr"/>
 				<file name = "dad.arc" type = "data" source = "iso/characters/dad/main.arc"/>
+
+				<!-- Perdition characters -->
+				<file name = "steven.chr" type = "data" source = "iso/characters/steven/steven.chr"/>
+				<file name = "steven.arc" type = "data" source = "iso/characters/steven/main.arc"/>
+				<file name = "st3v3n.chr" type = "data" source = "iso/characters/st3v3n/st3v3n.chr"/>
+				<file name = "st3v3n.arc" type = "data" source = "iso/characters/st3v3n/main.arc"/>
+				<file name = "carmine.chr" type = "data" source = "iso/characters/carmine/carmine.chr"/>
+				<file name = "carmine.arc" type = "data" source = "iso/characters/carmine/main.arc"/>
+				<file name = "a8f.chr" type = "data" source = "iso/characters/a8f/a8f.chr"/>
+				<file name = "a8f.arc" type = "data" source = "iso/characters/a8f/main.arc"/>
+				<file name = "glred.chr" type = "data" source = "iso/characters/glred/glred.chr"/>
+				<file name = "glred.arc" type = "data" source = "iso/characters/glred/main.arc"/>
+				<file name = "silver.chr" type = "data" source = "iso/characters/silver/silver.chr"/>
+				<file name = "silver.arc" type = "data" source = "iso/characters/silver/main.arc"/>
+				<file name = "bluetear.chr" type = "data" source = "iso/characters/bluetear/bluetear.chr"/>
+				<file name = "bluetear.arc" type = "data" source = "iso/characters/bluetear/main.arc"/>
+				<file name = "mateo.chr" type = "data" source = "iso/characters/mateo/mateo.chr"/>
+				<file name = "mateo.arc" type = "data" source = "iso/characters/mateo/main.arc"/>
 
 				<!-- Girlfriend assets -->
 				<file name = "gf.chr" type = "data" source = "iso/characters/gf/gf.chr"/>
@@ -104,6 +168,10 @@
 				<file name = "menu.mus" type = "xa" source = "iso/songs/menu.mus"/>
 				<file name = "week1a.mus" type = "xa" source = "iso/songs/week1a.mus"/>
 				<file name = "week1b.mus" type = "xa" source = "iso/songs/week1b.mus"/>
+				<file name = "pd1.mus" type = "xa" source = "iso/songs/pd1.mus"/>
+				<file name = "pd2.mus" type = "xa" source = "iso/songs/pd2.mus"/>
+				<file name = "pd3.mus" type = "xa" source = "iso/songs/pd3.mus"/>
+				<file name = "pd4.mus" type = "xa" source = "iso/songs/pd4.mus"/>
 			</dir>
 			
 			<!-- Dummy sectors -->

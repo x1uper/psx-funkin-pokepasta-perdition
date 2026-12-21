@@ -723,6 +723,9 @@ void Menu_Tick(void)
 			} menu_options[] = {
 				{NULL, StageId_Tutorial, "TUTORIAL", {"TUTORIAL", NULL, NULL}},
 				{"1", StageId_Bopeebo, "DADDY DEAREST", {"BOPEEBO", "FRESH", "DADBATTLE"}},
+				{"2", StageId_Prologue, "PERDITION PT 1", {"PROLOGUE", "STRANGLED", "CURSE"}},
+				{"3", StageId_Eightf, "PERDITION PT 2", {"8F", "MALFUNCTION", "TARNISHED"}},
+				{"4", StageId_Homicide, "PERDITION PT 3", {"HOMICIDE", "STRANGLED MARIO MIX", NULL}},
 			};
 			
 			//Initialize page
@@ -854,6 +857,14 @@ void Menu_Tick(void)
 				{StageId_Bopeebo, 0xFF9271FD, "BOPEEBO", 1},
 				{StageId_Fresh, 0xFF9271FD, "FRESH", 1},
 				{StageId_DadBattle, 0xFF9271FD, "DADBATTLE", 1},
+				{StageId_Prologue, 0xFF7A6BA8, "PROLOGUE", 3},
+				{StageId_Strangled, 0xFFC02828, "STRANGLED", 4},
+				{StageId_Curse, 0xFF3A3A3A, "CURSE", 5},
+				{StageId_Eightf, 0xFFFF0000, "8F", 6},
+				{StageId_Malfunction, 0xFFFF0000, "MALFUNCTION", 7},
+				{StageId_Tarnished, 0xFFAC3232, "TARNISHED", 8},
+				{StageId_Homicide, 0xFF6A8CD8, "HOMICIDE", 9},
+				{StageId_Smm, 0xFFC02828, "STRANGLED MARIO MIX", 10},
 			};
 			
 			//Initialize page

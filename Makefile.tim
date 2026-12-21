@@ -12,6 +12,22 @@ all: \
 	iso/characters/gf/main.arc \
 	iso/characters/gf/speaker.tim \
 	iso/stages/week1/back.arc \
+	iso/stages/graveyard/back.arc \
+	iso/characters/steven/main.arc \
+	iso/stages/pallettown/back.arc \
+	iso/characters/st3v3n/main.arc \
+	iso/stages/lab/back.arc \
+	iso/characters/carmine/main.arc \
+	iso/stages/battleground/back.arc \
+	iso/characters/a8f/main.arc \
+	iso/stages/glitched/back.arc \
+	iso/characters/glred/main.arc \
+	iso/stages/redroom/back.arc \
+	iso/characters/silver/main.arc \
+	iso/stages/snowfield/back.arc \
+	iso/characters/bluetear/main.arc \
+	iso/stages/mushroom/back.arc \
+	iso/characters/mateo/main.arc \
 
 iso/%.tim: iso/%.png
 	tools/funkintimpak/funkintimpak $@ $<
@@ -33,6 +49,31 @@ iso/characters/gf/main.arc: iso/characters/gf/gf0.tim iso/characters/gf/gf1.tim 
 
 # Week 1
 iso/stages/week1/back.arc: iso/stages/week1/back0.tim iso/stages/week1/back1.tim
+
+# Perdition
+iso/characters/steven/main.arc: iso/characters/steven/idle0.tim iso/characters/steven/idle1.tim iso/characters/steven/left.tim iso/characters/steven/down.tim iso/characters/steven/up.tim iso/characters/steven/right.tim
+iso/stages/graveyard/back.arc: iso/stages/graveyard/back0.tim iso/stages/graveyard/back1.tim
+
+iso/characters/st3v3n/main.arc: iso/characters/st3v3n/idle0.tim iso/characters/st3v3n/idle1.tim iso/characters/st3v3n/left.tim iso/characters/st3v3n/down.tim iso/characters/st3v3n/up.tim iso/characters/st3v3n/right.tim
+iso/stages/pallettown/back.arc: iso/stages/pallettown/back0.tim iso/stages/pallettown/back1.tim
+
+iso/characters/carmine/main.arc: iso/characters/carmine/idle0.tim iso/characters/carmine/idle1.tim iso/characters/carmine/left.tim iso/characters/carmine/down.tim iso/characters/carmine/up.tim iso/characters/carmine/right.tim
+iso/stages/lab/back.arc: iso/stages/lab/back0.tim iso/stages/lab/back1.tim
+
+iso/characters/a8f/main.arc: iso/characters/a8f/idle0.tim iso/characters/a8f/idle1.tim iso/characters/a8f/left.tim iso/characters/a8f/down.tim iso/characters/a8f/up.tim iso/characters/a8f/right.tim
+iso/stages/battleground/back.arc: iso/stages/battleground/back0.tim iso/stages/battleground/back1.tim
+
+iso/characters/glred/main.arc: iso/characters/glred/idle0.tim iso/characters/glred/idle1.tim iso/characters/glred/left.tim iso/characters/glred/down.tim iso/characters/glred/up.tim iso/characters/glred/right.tim
+iso/stages/glitched/back.arc: iso/stages/glitched/back0.tim iso/stages/glitched/back1.tim
+
+iso/characters/silver/main.arc: iso/characters/silver/idle0.tim iso/characters/silver/idle1.tim iso/characters/silver/left.tim iso/characters/silver/down.tim iso/characters/silver/up.tim iso/characters/silver/right.tim
+iso/stages/redroom/back.arc: iso/stages/redroom/back0.tim iso/stages/redroom/back1.tim
+
+iso/characters/bluetear/main.arc: iso/characters/bluetear/idle0.tim iso/characters/bluetear/idle1.tim iso/characters/bluetear/left.tim iso/characters/bluetear/down.tim iso/characters/bluetear/up.tim iso/characters/bluetear/right.tim
+iso/stages/snowfield/back.arc: iso/stages/snowfield/back0.tim iso/stages/snowfield/back1.tim
+
+iso/characters/mateo/main.arc: iso/characters/mateo/idle0.tim iso/characters/mateo/idle1.tim iso/characters/mateo/left.tim iso/characters/mateo/down.tim iso/characters/mateo/up.tim iso/characters/mateo/right.tim
+iso/stages/mushroom/back.arc: iso/stages/mushroom/back0.tim iso/stages/mushroom/back1.tim
 
 clean:
 	echo "Cleaning .arc and .tim files:"

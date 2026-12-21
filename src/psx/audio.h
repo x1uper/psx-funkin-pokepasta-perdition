@@ -16,6 +16,10 @@ typedef enum
   XA_Menu,   //MENU.XA
   XA_Week1A, //WEEK1A.XA
   XA_Week1B, //WEEK1B.XA
+  XA_Pd1, //PD1.XA
+  XA_Pd2, //PD2.XA
+  XA_Pd3, //PD3.XA
+  XA_Pd4, //PD4.XA
   
   XA_Max,
 } XA_File;
@@ -31,6 +35,18 @@ typedef enum
   //WEEK1B.XA
   XA_Dadbattle,
   XA_Tutorial,
+  //PD1.XA
+  XA_Prologue,
+  XA_Strangled,
+  //PD2.XA
+  XA_Curse,
+  XA_Eightf,
+  //PD3.XA
+  XA_Malfunction,
+  XA_Tarnished,
+  //PD4.XA
+  XA_Homicide,
+  XA_Smm,
   
   XA_TrackMax,
 } XA_Track;
